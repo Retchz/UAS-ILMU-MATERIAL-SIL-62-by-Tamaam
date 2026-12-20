@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ilmu Material: belajar dari nol (UTS & UAS)</title>
+<meta name="claude:search" content="Situs belajar Ilmu Material berbahasa Indonesia yang penuh warna, dibagi per sesi UTS dan UAS untuk setiap kuliah dan praktikum: pengantar dan ikatan atom, struktur kristal dan indeks Miller, diagram fasa Fe-Fe3C, cacat kristal, praktikum uji tarik, kekerasan dan impak, sifat fisis, termal, logam, polimer, komposit, serta material maju dan nanoteknologi. Semua dijelaskan dari nol dengan bahasa sederhana, lengkap dengan diagram, jembatan keledai, kartu hafalan, kalkulator rumus, kuis interaktif, bank soal, dan pembahasan soal tugas. Mirip buku catatan kuliah dan aplikasi latihan soal dengan tab berwarna.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#beranda"><i></i>Ilmu Material</a>
+  <nav class="tabs" id="tabs" aria-label="Bagian situs"></nav>
+  <input class="srch" id="srch" type="search" placeholder="Cari materi…" aria-label="Cari materi">
+  <div class="srchres" id="srchres"></div>
+</header>
+<div class="wrap">
+  <aside class="side" id="side" aria-label="Daftar isi"></aside>
+  <main id="main"><p>Memuat materi… Jika halaman ini tidak berubah, pastikan folder <code>content/</code> dan <code>assets/</code> ikut tersalin.</p></main>
+</div>
+<script src="content/home.js"></script>
+<script src="content/pendahuluan.js"></script>
+<script src="content/kristal.js"></script>
+<script src="content/fasa.js"></script>
+<script src="content/cacat.js"></script>
+<script src="content/mekanis.js"></script>
+<script src="content/soaluts.js"></script>
+<script src="content/fisis.js"></script>
+<script src="content/termal.js"></script>
+<script src="content/logam.js"></script>
+<script src="content/polimer.js"></script>
+<script src="content/komposit.js"></script>
+<script src="content/nano.js"></script>
+<script src="content/maju.js"></script>
+<script src="content/soal.js"></script>
+<script src="content/tugas.js"></script>
+<script src="content/cheatsheet.js"></script>
+<script src="content/glosarium.js"></script>
+<script src="assets/app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
